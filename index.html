@@ -3,19 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>AI Terms — Learn AI Terminology</title>
+  <title>Applied AI Labs - Terms To Know</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="app-header">
-    <div class="brand">AI Terms</div>
+    <div class="brand"><a href="http://www.appliedailabs.com" target="_blank" rel="noopener noreferrer" class="brand-link">Applied AI Labs</a> - Terms To Know</div>
     <div class="controls">
       <input id="search" type="search" placeholder="Search terms..." aria-label="Search terms">
+      <select id="difficultyFilter" aria-label="Filter by difficulty">
+        <option value="all">All Levels</option>
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
       <button id="themeToggle" aria-label="Toggle theme">🌓</button>
       <nav class="nav">
         <button data-view="glossary" class="nav-btn">Glossary</button>
         <button data-view="flashcards" class="nav-btn">Flashcards</button>
         <button data-view="quiz" class="nav-btn">Quiz</button>
+        <button data-view="manage" class="nav-btn">Manage</button>
       </nav>
     </div>
   </header>
@@ -33,7 +40,7 @@
     </article>
   </template>
 
-  <footer class="app-footer">Made for learning AI terminology • Local-only demo</footer>
+  <footer class="app-footer">Made for learning AI terminology • <a href="http://www.appliedailabs.com" target="_blank" rel="noopener noreferrer">Applied AI Labs</a></footer>
 
   <script src="app.js" defer></script>
 </body>
