@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Terms — Learn AI Terminology</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">AI Terms</div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search terms..." aria-label="Search terms">
+      <button id="themeToggle" aria-label="Toggle theme">🌓</button>
+      <nav class="nav">
+        <button data-view="glossary" class="nav-btn">Glossary</button>
+        <button data-view="flashcards" class="nav-btn">Flashcards</button>
+        <button data-view="quiz" class="nav-btn">Quiz</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <!-- Views will be rendered here -->
+  </main>
+
+  <template id="term-card">
+    <article class="term-card">
+      <h3 class="term-title"></h3>
+      <p class="term-snippet"></p>
+      <div class="term-tags"></div>
+      <button class="learn-btn">Learn</button>
+    </article>
+  </template>
+
+  <footer class="app-footer">Made for learning AI terminology • Local-only demo</footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
